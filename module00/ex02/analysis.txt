@@ -1,0 +1,52 @@
+Analysis of the lease and the Housing Code
+
+The lease is an unfurnished main residence, so Article L-210 applies and its provisions are mandatory: no contract may depart from them "to the detriment of the tenant."
+
+1. Notice period required by the lease
+
+Article 6.1 sets a notice period of three (3) months: "The tenant may end the agreement at any time, subject to a notice period of THREE (3) MONTHS." This matches the general rule in Article L-212, so the clause is valid.
+
+2. Does the tenant qualify for one month?
+
+Possibly, but it depends on facts the documents don't settle. Article L-213 allows one month in four cases:
+
+High-demand area (1°): Light City is on the appendix list, and the lease was signed in Light City. But the address field in the lease is blank, and the place of signing isn't the place of the home. You'd need to confirm that the flat itself is in Light City.
+Job situation (2°): a first job, an employer relocation, a job loss, or a new job after losing one. If your move is for one of these reasons, it qualifies.
+Health (3°): only with a doctor's certificate.
+Solidarity allowance (4°): only if you receive it.
+
+Whatever ground you use, the Code is strict: "A tenant who claims a reduced notice period must state the reason in their notice letter and provide proof of it when sending the letter. Otherwise, the three-month notice period applies." So the letter must name the ground and include the proof (for example, the employer's relocation letter or a document showing the flat is in a listed area).
+
+3. Earliest departure date (Article L-214)
+
+The notice period "starts on the day the landlord RECEIVES the notice letter," not the day you send it. Taking today (8 December 2026) and receipt in 2 days, the start date is 10 December 2026.
+
+Notice period	End of notice
+One month (if L-213 applies)	about 10 January 2027
+Three months (default)	about 10 March 2027
+
+The letter must go by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand against a signed receipt. Otherwise the start date is hard to prove.
+
+4. Compatibility with a move in 5 weeks
+
+Five weeks from today is about 12 January 2027.
+
+With one month's notice: compatible. The tenancy ends around 10 January, just before the move.
+With three months' notice: not compatible. The lease would run about two months past the move. Under L-215 you owe rent and charges for the whole notice period "unless the home is occupied before the end of the notice period by a new tenant, with the landlord's agreement." At €2,050 per month, that is roughly €4,100 of overlapping rent unless the landlord re-lets the flat early.
+
+So the one-month route matters here. Check whether you can document one of the L-213 grounds.
+
+5. Forbidden clauses (Article L-220)
+
+Any such clause "is deemed unwritten," while "the rest of the contract continues to apply."
+
+Lease clause	Code provision	Verdict
+Art. 4.1: rent paid "exclusively by direct debit"	L-220 a)	Forbidden
+Art. 4.2: penalty of 10% of rent per week of delay	L-220 b)	Forbidden
+Art. 7.5: "Keeping any pet whatsoever... is strictly forbidden"	L-220 c)	Forbidden, since the Code only allows banning dangerous species such as the Ravenous Bugblatter Beast of Traal
+Art. 7.3: insurance "exclusively with VOGON INSURANCE"	L-220 d)	Forbidden
+Section VIII: joint inventory at move-in and move-out	L-220 e)	Not violated, because it doesn't make you pay for the inventory
+
+Two other clauses are not covered by the extract you gave me. These are the quarterly VG-27b form requirement and the landlord's six-month notice in Art. 6.2. The clause that bars alterations without written consent (Section VII) is consistent with L-218.
+
+Practical point: you can ignore the four void clauses, including the late-fee penalty and the direct-debit obligation, without affecting the rest of the lease, and the landlord cannot enforce them.

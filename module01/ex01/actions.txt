@@ -1,1 +1,15 @@
-
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send Marek the AUBE status update (schedule, risks, proposal) | Me | Today (management committee in 2 days, 9am) |
+| Reply to Helena: firm answer on quantities (1,500 for launch + 300 delivered ~1 week after launch, 2,000 impossible), new prototype date | Me | Today |
+| Call Helena to reassure her and get her decision on the 300 extra units | Me | Within 2 days |
+| Ask Helena by when the packaging files with the new logo are needed and whether she must approve them before printing | Me | Today |
+| Brief Sofia on the packaging with the new logo (deadline + Helena's approval) | Me | Within 3 days, once Helena answers |
+| Adapt the packaging to the new Bazar Betelgeuse logo (logo changes in 10 days) | Sofia | To be set once the deadline and approval are known |
+| Send the matt brass renders to Helena | Sofia | In 3 days |
+| Produce the 3 matt brass prototypes | Thomas | In 9 days |
+| Confirm the exact number of globes (1,500) to Aiko, otherwise she loses the carrier slot | Me | Within 4 days |
+| Deliver the 1,500 globes at the Light City site | Kofi (Santraginus Glass) | In 3 weeks (21 days) |
+| Assemble the lamps (2 weeks after globes delivery), then transport them to the warehouses (3 days) | Thomas / Aiko | Assembly done in 35 days, delivered in 38 days (launch in 42 days) |
+| Monitor the schedule and alert Marek and Helena immediately of any slip | Me | Ongoing |
+ 

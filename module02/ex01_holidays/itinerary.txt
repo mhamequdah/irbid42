@@ -1,1 +1,56 @@
+PROGRAMME
+Day 1 — Saturday
+- 8:00 am: depart Light City spaceport on the Deep Blue regular spaceship
+- 2:00 pm: arrival on Santraginus V, check in at Seaside Guesthouse (family room)
+- Afternoon: pink sand beach (free, lifeguards until 6 pm)
+- Evening: dinner (meals budget)
 
+Day 2 — Sunday
+- Breakfast at the guesthouse (included)
+- Towel Museum (open every day)
+- Afternoon: pink sand beach
+- No boat trip today (not running on Sundays)
+
+Day 3 — Monday
+- Breakfast at the guesthouse (included)
+- Boat trip to meet the singing fish (runs every day except Sunday)
+- Afternoon: pink sand beach
+
+Day 4 — Tuesday
+- Breakfast at the guesthouse (included)
+- Free day on the pink sand beach (lifeguards 10 am to 6 pm)
+- Giant Shrimps water park NOT planned: closed on Tuesdays
+
+Day 5 — Wednesday
+- Breakfast at the guesthouse (included), check out
+- 10:00 am to 12:00 pm: last visit to the pink sand beach (within lifeguard hours, 10 am to 6 pm)
+- Afternoon: get to the spaceport in time for the 4:00 pm departure
+- 4:00 pm: departure from Santraginus V on the Deep Blue
+
+BUDGET
+| Item          | Calculation                                                                 | Amount (€) |
+|---------------|-----------------------------------------------------------------------------|------------|
+| Transport     | Deep Blue return: 2 adults x 180 + 2 children x 90 = 360 + 180              | 540        |
+| Accommodation | Seaside Guesthouse family room (breakfast incl.): 120 x 4 nights            | 480        |
+| Meals         | (2 adults x 25 + 2 children x 15) x 5 days = 80 x 5; excludes breakfast (included in the guesthouse) | 400        |
+| Activities    | Towel Museum: 2 x 10 + 2 x 0 = 20; Boat trip: 2 x 15 + 2 x 8 = 46; Beach: 0 | 66         |
+| Total         | 540 + 480 + 400 + 66                                                        | 1486       |
+
+Budget limit: 1500. Remaining: 14.
+
+CHECKS
+- Big Fish Hotel rejected: adults and children over 12 only, and our children are under 12.
+- Wave Campsite rejected: closed for works, reopening in 2 months (after our trip).
+- Seaside Guesthouse: families welcome, family room for 4, breakfast included, so no extra 8 per person per day for breakfast.
+- Accommodation: 5 days = 4 nights (Saturday to Wednesday), so 4 x 120.
+- Meals: arrival day and departure day count as full days, so 5 days of meals, not 4.
+- Meals: the 400 is for meals excluding breakfast; breakfast is covered by the guesthouse.
+- Child prices applied only to children under 12 (transport, meals, activities).
+- Transport: Deep Blue arrives at 2 pm on day 1 and the return leaves at 4 pm on day 5, so the schedule fits; it is cheaper than the Marlin (960 total), which would blow the budget.
+- Towel Museum: open every day, so Sunday is fine; children free.
+- Boat trip: not on Sundays, so scheduled on Monday.
+- Giant Shrimps water park: closed on Tuesdays, and skipped anyway to stay within budget (64 would exceed the 14 left).
+- Discovery dive: not booked, requires age 10 or more.
+- Pink sand beach: free, lifeguards 10 am to 6 pm, so only used within those hours (day 1 from 2 pm, day 5 from 10 am to 12 pm).
+- Fishing is forbidden (protected fish): not planned.
+- Additions rechecked: 360 + 180 = 540; 120 x 4 = 480; 80 x 5 = 400; 20 + 46 = 66; 540 + 480 + 400 + 66 = 1486 <= 1500.

@@ -1,1 +1,41 @@
+PROGRAMME
+PROPOSAL ONLY: this programme must be reviewed and approved by a health professional (doctor or physiotherapist) before I start. It may be changed or refused by that professional.
+Rules for every session: 3 min gentle warm-up included in the duration, rest 30-60 sec between sets, flat ground only (no stairs, no slopes), no jumping, no deep squats, no lunges, no kneeling. If the knee pain increases during or after an exercise, I stop that exercise and ask the professional. At least one rest day between sessions.
 
+Week 1
+| Session | Exercises | Duration |
+|---------|-----------|----------|
+| 1 | Warm-up (3), easy flat walk (18), glute bridges 2x10 small range, calf raises with hands on a wall 2x10, stretching (2) | 30 min |
+| 2 | Warm-up (3), side-lying leg raises 2x10 per side, standing hip abduction with a hand on a wall 2x10 per side, glute bridges 2x10, stretching of calves and hamstrings (5) | 25 min |
+| 3 | Warm-up (3), easy flat walk (22), shoulder and back mobility stretches (5) | 30 min |
+
+Week 2
+| Session | Exercises | Duration |
+|---------|-----------|----------|
+| 1 | Warm-up (3), flat walk (18), glute bridges 3x10, calf raises 2x12, stretching (2) | 30 min |
+| 2 | Warm-up (3), side-lying leg raises 3x10 per side, standing hip abduction 3x10 per side, glute bridges 3x10, dead bug (slow, small movements) 2x8, stretching (5) | 25 min |
+| 3 | Warm-up (3), flat walk (24), stretching (3) | 30 min |
+
+Week 3
+| Session | Exercises | Duration |
+|---------|-----------|----------|
+| 1 | Warm-up (3), flat walk with 3 brisk intervals of 2 min (18), glute bridges 3x12, calf raises 3x12, stretching (2) | 30 min |
+| 2 | Warm-up (3), hip hinge with an empty box, back straight 2x8, side-lying leg raises 3x12 per side, standing hip abduction 3x10 per side, dead bug 3x8, stretching (5) | 26 min |
+| 3 | Warm-up (3), flat walk (22), incline plank with hands on a wall 2x20 sec, stretching (3) | 30 min |
+
+Week 4
+| Session | Exercises | Duration |
+|---------|-----------|----------|
+| 1 | Warm-up (3), flat walk with 4 brisk intervals of 2 min (17), glute bridges 3x15, calf raises 3x15, stretching (2) | 30 min |
+| 2 | Warm-up (3), hip hinge with a light box (2-3 kg) 3x8, standing hip abduction 3x12 per side, side-lying leg raises 3x12 per side, dead bug 3x10, stretching (5) | 27 min |
+| 3 | Warm-up (3), flat walk (22), incline plank with hands on a wall 3x20 sec, stretching (2) | 30 min |
+
+SLEEPING BETTER
+1. Keep fixed times: go to bed and wake up at roughly the same time every day, including days off.
+2. Stop screens (phone, laptop, TV) about 1 hour before bed, and keep the bedroom dark, quiet and cool.
+3. Avoid caffeine in the afternoon and heavy meals late in the evening; finish exercising at least 2 hours before bedtime.
+
+WHAT AI DOESN'T REPLACE
+- Why see a professional before starting: An AI cannot examine my knee, test how it moves, or know my medical history. Knee pain when going down stairs for two weeks can have several different causes, and only a doctor or physiotherapist can find which one it is. The right exercises depend on that cause, so a programme made without it could make the problem worse. The professional can approve, adjust or replace every exercise in this proposal.
+- Signs that should make me see one quickly: pain that lasts or gets worse; a swollen, hot or red knee; the knee locking, giving way or feeling unstable; being unable to put weight on the leg or to fully bend or straighten it; pain at night or at rest; fever together with knee pain; numbness or tingling in the leg. If an exercise makes the pain worse, I stop and get advice.
+- AI answers that seemed too sure of themselves: The AI said the programme was "simple strengthening for the hips, glutes and calves, which takes load off the knee", as if it were a fact, but it cannot know what my knee tolerates. Its first draft also contained "seated leg extensions" and "plank on knees", two exercises that put stress on the knee, and it presented them without any warning; I had to remove them. Its sets, repetitions and speed of progression sounded precise but are generic numbers not based on any examination. Whenever an AI suggests a cause for the pain or a treatment, I treat it as a warning sign, not as an answer.

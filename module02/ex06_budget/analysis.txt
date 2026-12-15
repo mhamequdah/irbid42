@@ -1,1 +1,122 @@
+HOUSEHOLD SPENDING ANALYSIS - JOINT ACCOUNT (LAST 3 MONTHS) - MOVE FROM LIGHT CITY TO MAGRATHEA
+=====================================================================================================
 
+Source: statements.csv (77 transactions: 6 salary credits, 71 debits). The file only gives
+"month relative to today" and "day of month" - there is no year and no actual calendar month,
+so dates below are written as "day X of <month label>".
+All amounts in euros (€).
+
+Income (for reference): 2,600.00 (Kuiper Stellar Transport) + 3,400.00 (Lumio) = 6,000.00 per month,
+18,000.00 over 3 months. Income is NOT included in the spending tables.
+
+Category assumptions (the CSV has no categories, I assigned them from the labels):
+- Housing = rent, residence parking, electricity
+- Food = supermarket, Light City Market, restaurants
+- Transport = Light City transport passes, fuel
+- Subscriptions = StreamGalaxy, Babel Music, Galactic Prime
+- Leisure = cinema, holiday club, water park, bookshop, Zaphod Fitness gym
+- Insurance = Vogon home, Towel home contents, Towel Spacecar
+- Telecom & Internet = Subetha Telecom broadband + plan x2
+- Health = pharmacy; School = school supplies + school canteen; Moving = moving boxes (one-off)
+
+
+1. SPENDING BY CATEGORY
+-----------------------
+
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing | 2,205.40 | 2,212.10 | 2,198.60 | 6,616.10 |
+| Food | 756.95 | 847.60 | 650.60 | 2,255.15 |
+| Transport | 164.40 | 208.80 | 164.40 | 537.60 |
+| Subscriptions | 35.97 | 35.97 | 68.96 | 140.90 |
+| Leisure | 91.00 | 387.90 | 45.00 | 523.90 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Telecom & Internet | 85.00 | 85.00 | 85.00 | 255.00 |
+| Health | 23.80 | 0.00 | 15.40 | 39.20 |
+| School | 0.00 | 0.00 | 197.60 | 197.60 |
+| Moving (one-off) | 0.00 | 0.00 | 54.90 | 54.90 |
+| Total | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+Check of totals:
+- 3 months ago: 2,205.40 + 756.95 + 164.40 + 35.97 + 91.00 + 134.00 + 85.00 + 23.80 + 0.00 + 0.00 = 3,496.52
+- 2 months ago: 2,212.10 + 847.60 + 208.80 + 35.97 + 387.90 + 134.00 + 85.00 + 0.00 + 0.00 + 0.00 = 3,911.37
+- Last month:   2,198.60 + 650.60 + 164.40 + 68.96 + 45.00 + 134.00 + 85.00 + 15.40 + 197.60 + 54.90 = 3,614.46
+- Overall: 3,496.52 + 3,911.37 + 3,614.46 = 11,022.35 (equals the sum of the Total column)
+- Average spending: 11,022.35 / 3 = 3,674.12 per month (vs 6,000.00 income).
+Note: the 2,050.00 rent is by far the largest item (6,150.00 of the 6,616.10 housing total).
+Chart: see chart.png (total per category over 3 months).
+
+
+2. ANOMALIES
+------------
+
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| Day 14 of 2 months ago | CARD HYPERION SUPERMARKET | -132.40 | Charged twice on the same day for the exact same amount (two lines of -132.40): probable duplicate card payment. 132.40 may be recoverable. It also inflates that month's food total (847.60). |
+| Day 12 of 3 months ago, 2 months ago and last month | DD STREAMGALAXY | -12.99 (twice each month) | The same subscription is debited twice on the same day, every month, for the same amount (3 x 2 lines). Either a duplicate subscription/account or a billing error. Extra cost over the 3 months: 3 x 12.99 = 38.97. |
+| Day 12 of last month | DD STREAMGALAXY | -15.99 | One of the two StreamGalaxy debits rose from 12.99 to 15.99 (+3.00, +23.1%) with no explanation in the file. |
+| Day 14 of last month | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | -29.99 | New recurring debit that does not appear in the previous 2 months. It is the most expensive subscription on the account. |
+| Day 27 of 2 months ago | CARD FUEL ORBITAL STATION 7 | -112.80 | Fuel bill is 44.40 (+64.9%) higher than the 68.40 paid in each of the other two months, at the same station. Unexplained spike. |
+| Day 19 of 3 months ago | CARD MILLIWAYS RESTAURANT | -186.00 | Exceptional restaurant bill, 2.6 times the other restaurant payment in the file (72.00). Only 1 restaurant payment in that month, so it stands out. |
+| Day 3 of 2 months ago | CARD LITTLE VOGONS HOLIDAY CLUB | -240.00 | Largest one-off discretionary payment of the 3 months and a one-time item (no equivalent in other months). Pushes leisure to 387.90 vs 91.00 and 45.00. |
+
+Observation (not counted as an error): the account holds two home-related insurances,
+VOGON INSURANCE HOME (42.00) and TOWEL INSURANCE HOME CONTENTS (38.00). They may cover
+different things (building vs contents), but the file does not say so, so it is worth checking
+for overlap. Also, "MOVING BOXES" last month (54.90) is a one-off linked to the move, not an error.
+
+
+3. SAVINGS
+----------
+
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel the duplicate StreamGalaxy debit (second 12.99 line, billed every month) | 12.99 x 12 months = 155.88 | 155.88 |
+| Cancel the Galactic Prime subscription (new last month, 29.99/month) if it is not essential | 29.99 x 12 months = 359.88 | 359.88 |
+| Halve restaurant spending (average 86.00/month = 258.00 / 3) | 86.00 x 50% = 43.00 per month; 43.00 x 12 = 516.00 | 516.00 |
+| Total | 155.88 + 359.88 + 516.00 | 1,031.76 |
+
+Notes: the gain on the first line assumes the second StreamGalaxy debit is not a separate service in use.
+The restaurant target (50%) is my assumption, not a figure from the file. The gym (45.00/month) and
+transport passes are not listed here because they disappear with the move (see section 4), so counting
+them would double count.
+
+
+4. MONTHLY BUDGET ON MAGRATHEA
+------------------------------
+
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650.00 | Including charges (given) |
+| Electricity | 95.37 | Average of 3 statements (95.40 + 102.10 + 88.60 = 286.10; /3). Assumes electricity is NOT in the rent charges - to be checked |
+| Home insurance (Vogon) | 42.00 | Unchanged, DD VOGON INSURANCE HOME (new address to be notified) |
+| Home contents insurance (Towel) | 38.00 | Unchanged |
+| Car insurance (Towel Spacecar) | 54.00 | Unchanged |
+| Telecom: broadband + 2 plans | 85.00 | 35.00 + 50.00, identical all 3 months |
+| Subscriptions | 68.96 | Latest month: StreamGalaxy 15.99 + 12.99 + Babel 9.99 + Galactic Prime 29.99 |
+| Groceries | 584.85 | Average supermarket spend 1,754.55 / 3, excluding the duplicate 132.40 charge; Light City Market removed |
+| Restaurants | 86.00 | Average (186.00 + 0.00 + 72.00 = 258.00; /3) |
+| Fuel | 83.20 | Average (68.40 + 112.80 + 68.40 = 249.60; /3). Likely car use goes up without the transport pass |
+| Pharmacy | 13.07 | Average (23.80 + 0.00 + 15.40 = 39.20; /3) |
+| Leisure (cinema, water park, bookshop, holiday club) | 129.63 | Average (46.00 + 240.00 + 64.00 + 38.90 = 388.90; /3); gym removed |
+| Total | 2,930.08 | Sum of the 12 lines above |
+
+Check of total: 1,650.00 + 95.37 + 42.00 + 38.00 + 54.00 + 85.00 + 68.96 + 584.85 + 86.00 + 83.20 + 13.07 + 129.63 = 2,930.08
+Compared with the 6,000.00 monthly income in the file, this leaves about 3,069.92 per month.
+
+Expenses REMOVED because they are linked to Light City:
+- DD LIGHT CITY RESIDENCE PARKING: 60.00 / month
+- CARD LIGHT CITY TRANSPORT PASS X2: 96.00 / month
+- DD ZAPHOD FITNESS CLUB LIGHT CITY (gym): 45.00 / month
+- CARD LIGHT CITY MARKET: average 36.73 / month (34.50 + 41.20 + 34.50 = 110.20; /3), removed from the groceries figure
+- DD LIGHT CITY SCHOOL CANTEEN: 110.00 (appeared once, last month)
+Also excluded as one-offs: the moving boxes (54.90), school supplies (87.60) and the duplicate supermarket charge (132.40).
+
+Missing information / assumptions (not invented, please check):
+- Whether electricity, internet or other utilities are included in the 1,650 rent "charges".
+- Replacement costs in Magrathea (new parking, a new gym, a new school canteen, new transport passes)
+  are unknown, so none is included. If the car replaces the transport passes, fuel (83.20) may increase.
+- Grocery, restaurant and leisure prices in Magrathea are unknown; Light City averages are used.
+- The CSV covers only 3 months, so annual costs (e.g. holiday club, school supplies) are not fully captured.
+- The Magrathea budget keeps the current subscriptions and insurance as they are; the savings of section 3
+  are NOT applied in it. Applying them would lower the total by about 85.98 / month (1,031.76 / 12).
